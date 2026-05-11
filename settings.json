@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "SoloCloudHosting",
+    "username": "DEVELOPER",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "Playtime_SMP_S1.aternos.me",
-    "port": 38280,
+    "ip": "hypermsp.aternos.me",
+    "port": 13913,
     "version": "1.20.1",
     "try-creative": false
   },
